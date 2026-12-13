@@ -1,8 +1,8 @@
-## JD's Pong
+# JD's Pong
 
 A browser-based Pong game developed from scratch using JavaScript, HTML, and CSS.
 
-# Features
+## Features
 
 -Single-player mode against an AI opponent
 -Multiple difficulty levels
@@ -13,7 +13,7 @@ A browser-based Pong game developed from scratch using JavaScript, HTML, and CSS
 -Responsive keyboard controls
 -Browser-based gameplay with no installation required
 
-# Technologies Used
+## Technologies Used
 
 -JavaScript
 -HTML5
@@ -21,7 +21,7 @@ A browser-based Pong game developed from scratch using JavaScript, HTML, and CSS
 -Git
 -GitHub Pages
 
-# What I Learned
+## What I Learned
 
 Through this project, I gained experience with:
 
@@ -33,7 +33,7 @@ Through this project, I gained experience with:
 -Front-end web development
 -Version control with Git and GitHub
 
-# Installation
+## Installation
 
 Clone the repository:
 
